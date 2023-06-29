@@ -2,6 +2,10 @@ Events are generated from files in the **_events** folder.
 
 Training events are generated from files in the **_trainingevents** folder.
 
+## Image size
+
+Images for the event (shown on the event listing page), should be 360px x 200px.
+
 ## FrontMatter
 
 Event specific information is nested in the Front Matter under an `event:` node:
