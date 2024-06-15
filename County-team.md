@@ -8,14 +8,14 @@ For each individual member, they can belong to one or more group and have one or
 
 The groups currently defined are:
 
-- commissioners - for the CC and ACCs
-- divcomm - for divisional commissioners
-- youthopp - for youth opportunities team lead volunteers
-- outdoor - for outdoor team lead volunteers
-- international - for international team lead volunteers
-- leads - for all other lead volunteers
-- vp - for vice-presidents
-- staff - for staff members
+- `commissioners` - for the CC and ACCs
+- `divcomm` - for divisional commissioners
+- `youthopp` - for youth opportunities team lead volunteers
+- `outdoor` - for outdoor team lead volunteers
+- `international` - for international team lead volunteers
+- `leads` - for all other lead volunteers
+- `vp` - for vice-presidents
+- `staff` - for staff members
 
 These groups are what the county team page looks for to display the county team. If a group is created outside of this list, it won't be automatically shown on the page.
 
@@ -67,3 +67,5 @@ groups:
 <dt>vacancyurl</dt>
 <dd>The URL to the vacancy for this role. Vacancies on the Hertfordshire site should use a relative URL.</dd>
 </dl>
+
+**Note:** The site previously had a page for each volunteer with some text about the volunteer and photos. This is still present on older profiles but isn't required for current setup.
