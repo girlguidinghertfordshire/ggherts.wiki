@@ -24,7 +24,7 @@ Event specific information is nested in the Front Matter under an `event:` node:
 <dt>contact_number</dt>
 <dd>Contact information to show on event page</dd>
 <dt>book_now_link</dt>
-<dd>URL of EventBrite page (or similar) to book the activity.</dd>
+<dd>URL of EventBrite page (or similar) to book the activity. <strong>Don't</strong> put email addresses as this URL.</dd>
 <dt>image</dt>
 <dd>Path to the image used on the listing page for this news article. Current articles use the legacy WordPress path; add new images, PDFs, Word docs to the <code>/assets</code> folder</dd>
 <dt>type</dt>
