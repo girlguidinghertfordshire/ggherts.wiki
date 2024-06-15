@@ -6,16 +6,16 @@ The website is built using a Jekyll static site generator. It consists of collec
 
 The collections use a simplified form of markup, called markdown, to organise the pages. There are collections on the site for:
 
-* Events
-* Fundraising ideas (HGC)
-* County team
-* Membership updates
-* Nights away
-* Noticeboard
-* News
-* Shops & depots
-* Training events
-* Vacancies
+* [Events](Events-and-training-pages)
+* [Fundraising ideas (HGC)](Fundraising-ideas)
+* [County team](County-team)
+* [Membership updates](Membership-updates)
+* [Nights away](Shops-and-nights-away)
+* [Noticeboard](News-and-noticeboard-posts)
+* [News](News-and-noticeboard-posts)
+* [Shops & depots](Shops-and-nights-away)
+* [Training events](Events-and-training-pages)
+* [Vacancies](Vacancies)
 
 ## Front matter
 
@@ -57,12 +57,12 @@ Dates within front matter should be shown in international format: `yyyy-MM-ddTH
 
 Markdown is a simplified language for marking up documents.
 
-- \#\# Heading 2 text (heading 1 is always set automatically)
-- \#\#\# Heading 3 text
-- **\*\*Bold\*\*** - two asterisks either side of the text
-- *\*Italic\** - single asterisk either side of the text
-- \[Text to link\]\(/news/\)
-- \- bulleted list
+\#\# Heading 2 text (heading 1 is always set automatically)  
+\#\#\# Heading 3 text  
+**\*\*Bold\*\*** - two asterisks either side of the text  
+*\*Italic\** - single asterisk either side of the text  
+\[Text to link\]\(/news/\)  
+\- bulleted list  
 
 ```markdown
 ## Example subheading
