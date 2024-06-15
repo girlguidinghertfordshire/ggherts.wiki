@@ -2,6 +2,10 @@
 
 Posts for the news pages are in the `_posts` folder, posts for noticeboard pages are in the `_noticeboards` folder.
 
+## Image size
+
+Images for the news item (shown on the news/noticeboard listing page), should be 360px x 200px.
+
 ## Template
 
 ```yaml
@@ -15,6 +19,7 @@ description: Some description text
 author:
   display_name: author name
 ---
+Text for news item starts here...
 ```
 
 <dl>
