@@ -1,6 +1,8 @@
-Events are generated from files in the **_events** folder.
+# Events and training pages
 
-Training events are generated from files in the **_trainingevents** folder.
+Events are generated from files in the `_events` folder.
+
+Training events are generated from files in the `_trainingevents` folder.
 
 ## Image size
 
@@ -14,7 +16,7 @@ Event specific information is nested in the Front Matter under an `event:` node:
 <dt>start_date</dt>
 <dd>The event start date. Use the format yyyy-MM-dd (eg. 2023-07-01 for 1 July 2023) <strong>Events are sorted in ascending order of start date</strong></dd>
 <dt>end_date
-<dd>The event end date (optional). Listing pages will automatically exclude events which are in the past whenever the site is generated, though the page remains available and may be linked to from the in-page navigation.</dd>
+<dd>The event end date (optional). Listing pages will automatically exclude events which are in the past whenever the <em>site is generated</em>, though the page remains available and may be linked to from the in-page navigation.</dd>
 <dt>address</dt>
 <dd>The address or location of the event (shown on the right-hand side of the page on the individual event page)/<dd>
 <dt>contact_name</dt>
@@ -56,7 +58,7 @@ Event specific information is nested in the Front Matter under an `event:` node:
 <dd>The County/Division to show the event under. If the event is in a Hertfordshire division then enter the location in this format <code>Hertfordshire, Central</code>. This is necessary for the listing page filters to work correctly. You can add any location in this list.
 </dl>
 
-```
+```yaml
 ---
 title: Great Patrol Hunt 2021/2022 Round 1
 date: 2021-03-17 12:15:58.000000000 +00:00
@@ -75,17 +77,22 @@ event:
   location: 
   - Hertfordshire
 ---
+Text for event page goes here.
 ```
+
 ## Special notes
 
 ### 1st response courses
 
 If the event type is a 1st response course, then a paragraph is automatically appended to the page informing the user of the requirement to complete the 1st response e-learning.
 
+![First aid text automatically displayed](images/first-aid-text.png)
+
 As there is often more than one 1st response course advertised at a time, it will be necessary to use the `permalink:` tag in the FrontMatter to specify a unique page URL.
 
 ## Template
-```
+
+```yaml
 ---
 title: 'Your event'
 date: null
