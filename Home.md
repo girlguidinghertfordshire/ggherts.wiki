@@ -1,6 +1,6 @@
 # Girlguiding Hertfordshire website
 
-The website is built using a Jekyll static site generator. It consists of collections and static pages.
+The website is built using a [Jekyll](https://jekyllrb.com/) static site generator. It consists of collections and static pages.
 
 ## Collections
 
@@ -19,7 +19,7 @@ The collections use a simplified form of markup, called markdown, to organise th
 
 ## Front matter
 
-Jekyll pages have a section at the top called **Front matter**. This contains information about the page in YAML format which helps the site organise its content. The front matter is separated by two sets of three dashes:
+Jekyll pages have a section at the top called [**Front matter**](https://jekyllrb.com/docs/front-matter/). This contains information about the page in YAML format which helps the site organise its content. The front matter is separated by two sets of three dashes:
 
 ```yaml
 ---
@@ -88,3 +88,23 @@ This will appear on the web page as:
 - There should be one blank line before a list is started and one afterwards.
 - Paragraphs should have one clear blank line between them.
 - There should be one blank line after the last line of content.
+
+## Documents and images
+
+All documents and images should be placed in the `assets` folder.
+
+Documents are separated only by year in the `docs` folder, for example `/assets/docs/2024/2024-r1-gph-results.pdf`.
+
+Images also have a folder for each month in the year, for example `/assets/images/2024/06/great-patrol-hunt.webp`.
+
+The preferred image format is `webp` as it tends to produce smaller image sizes, though `.jpg` or `.png` images will also work.
+
+### Naming
+
+For consistency the names of all images and documents should be lowercase, separated by hyphens, for example: `great-patrol-hunt.webp` or `2024-r1-gph-results.pdf`
+
+### Caching
+
+Caching is a technique which is used to speed up the website and reduce the number of requests the user's browser makes. The effect of this is that once any document or image has been published on the website the filename **must** be changed if the file itself is changed.
+
+So if you publish an image as `image.webp` and you want to change it, you will need to update the image name to be different, for example: `image1.webp`. This applies to all static file types on the site.
