@@ -14,7 +14,13 @@ title: Post title
 date: 2024-06-09T15:23:00 +01:00
 image: /assets/images/2024/02/1st-response.webp
 categories:
+  - Announcements
+  - Badges
+  - Policies
   - Training
+  - Volunteers
+  - Notice
+  - Things to do
 description: Some description text
 author:
   display_name: author name
