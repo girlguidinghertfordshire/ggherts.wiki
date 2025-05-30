@@ -97,7 +97,7 @@ As there is often more than one 1st response course advertised at a time, it wil
 title: 'Your event'
 date: null
 event:
-    start_date: '2023-07-01'
+    start_date: '2025-07-01'
     end_date: ''
     address: null
     contact_name: null
@@ -137,7 +137,6 @@ event:
         - 'Hertfordshire, St Albans'
         - 'Hertfordshire, Stevenage'
         - 'Hertfordshire, West'
-lastmod: '2022-01-25T20:32:22.789Z'
 ---
 Start your content here...
 
